@@ -1,0 +1,17 @@
+[
+  {
+    "name": "ai/qwen3",
+    "display_name": "Qwen3",
+    "default": true
+  },
+  {
+    "name": "ai/deepseek-r1-distill-llama",
+    "display_name": "DeepSeek R1 Distill Llama",
+    "default": false
+  },
+  {
+    "name": "ai/smollm3",
+    "display_name": "SmolLM3",
+    "default": false
+  }
+]
